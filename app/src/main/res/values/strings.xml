@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MyPlaces</string>
+
+    <string name="saved_locations">View saved locations</string>
+    <string name="location_details">View location</string>
+    <string name="dummy_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+
+
+    <string name="google_maps_key">AIzaSyDrghvDwO1-IpfBdURk5XK1C8oPLfHIOTc</string>
+
+
+
+</resources>
